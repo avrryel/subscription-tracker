@@ -26,7 +26,7 @@ Deploy your own copy
 Fork this repository (keep it public).
 Open Settings → Pages.
 Under Deploy from a branch, choose main and / (root), then save.
-After a few minutes your app is live at https://YOUR-USERNAME.github.io/YOUR-REPO/.
+After a few minutes your app is live at [https://avrryel.github.io/subscription-tracker/](https://github.com/avrryel/subscription-tracker/tree/main).
 Built with
 
 HTML, CSS and vanilla JavaScript, written with the help of AI.
